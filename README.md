@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0136-single-number](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0162-find-peak-element](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0162-find-peak-element/) | Medium |
+| [0200-number-of-islands](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0646-maximum-length-of-pair-chain](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [0704-binary-search](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0704-binary-search/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/ssanskruti17-tech/Leetcode/tree/main/1200-minimum-absolute-difference/) | Easy |
@@ -119,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0094-binary-tree-inorder-traversal](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0547-number-of-provinces/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -132,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0547-number-of-provinces/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -160,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0200-number-of-islands](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0547-number-of-provinces/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -169,4 +173,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
