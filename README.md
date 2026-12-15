@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0020-valid-parentheses](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ssanskruti17-tech/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0344-reverse-string](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0680-valid-palindrome-ii/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ssanskruti17-tech/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ssanskruti17-tech/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -151,6 +153,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0160-intersection-of-two-linked-lists](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/ssanskruti17-tech/Leetcode/tree/main/0328-odd-even-linked-list/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ssanskruti17-tech/Leetcode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
